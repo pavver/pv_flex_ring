@@ -1,0 +1,16 @@
+[package]
+name = "pv_flex_ring"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "A ring of byte lines of different lengths in a fixed space: no_std, no allocation, no unsafe"
+license = "MIT"
+repository = "https://github.com/pavver/pv_flex_ring"
+keywords = ["ring-buffer", "circular-buffer", "no-std", "embedded", "log"]
+categories = ["data-structures", "embedded", "no-std"]
+exclude = ["fuzz", "tools", "AGENTS.md", "CLAUDE.md", "MAP.md", "*/MAP.md"]
+
+[dependencies]
+
+[dev-dependencies]
+proptest = "1.12.0"
